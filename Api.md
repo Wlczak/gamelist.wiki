@@ -4,4 +4,3 @@
 
 ### dbQuery
 
-structure:
