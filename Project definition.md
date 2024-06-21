@@ -4,12 +4,12 @@ This is the definition of what I want to achieve and work on in this project
 
 ## Techical specifications
 
-- Core server: apache
-- Backend language: php 8.3
-- Backend framework: slim
-- Backend dependecies manager: composer
-- Frontend language: javascript
-- Styling library: bootstrap 5.3
+- Core server: `apache`
+- Backend language: `php 8.3`
+- Backend framework: `slim`
+- Backend dependecies manager: `composer`
+- Frontend language: `javascript`
+- Styling library: `bootstrap 5.3`
 
 - Backend and frontend communication - custom JSON api
 
