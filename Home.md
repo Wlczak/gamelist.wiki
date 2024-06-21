@@ -1,1 +1,1 @@
-Welcome to the gamelist wiki!
+# Welcome to the gamelist wiki
