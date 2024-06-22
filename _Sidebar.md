@@ -1,1 +1,1 @@
-[Home](https://github.com/Wlczak/gamelist/wiki)
+- [Home](https://github.com/Wlczak/gamelist/wiki)
