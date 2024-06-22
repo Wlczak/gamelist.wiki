@@ -1,0 +1,1 @@
+If you have any questions about this wiki or this project feel free to reach out on discord `@wlczak`
