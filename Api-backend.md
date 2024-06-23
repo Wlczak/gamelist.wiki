@@ -3,7 +3,8 @@
 ## Request types
 
 - [string queryType] :
-  - "privateList"
+  - "getList"
+  - "removeTask"
 
 ## dbQuery - privateList
 
